@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Braille Go — mooexpress</title>
+  <meta name="description" content="Braille Go turns braille into text on iPhone and iPad.">
+  <style>
+    :root {
+      --bg: #fafafa;
+      --fg: #1a1a1a;
+      --muted: #666;
+      --border: #e5e5e5;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111;
+        --fg: #eee;
+        --muted: #999;
+        --border: #2a2a2a;
+        --accent: #60a5fa;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem;
+    }
+    a { color: var(--accent); }
+    .back { font-size: 0.9rem; text-decoration: none; }
+    h1 { margin: 1.5rem 0 0.25rem; font-size: 2rem; line-height: 1.2; }
+    .updated { margin: 0 0 2rem; color: var(--muted); }
+    .summary {
+      margin: 0 0 2.5rem;
+      padding: 1rem 1.25rem;
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 6px;
+    }
+    h2 { margin: 2.5rem 0 0.5rem; font-size: 1.2rem; }
+    p { margin: 0 0 1rem; }
+    ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+    li { margin-bottom: 0.4rem; }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="/">&larr; mooexpress</a>
+
+    <h1>Braille Go</h1>
+    <p class="updated">For iPhone and iPad</p>
+
+    <p class="summary">Braille Go turns braille into text. Tap the dots you see or feel, and the app shows the English translation as you go.</p>
+
+    <p>It is made for reading braille out in the world: room signs, lift buttons, labels and notices.</p>
+    <ul>
+      <li>Six-dot pad with large, easy-to-hit dots</li>
+      <li>Live translation of letters, numbers, punctuation and common contractions</li>
+      <li>Save entries and attach a photo of the sign or label</li>
+      <li>Export your entries as a CSV file</li>
+      <li>Works with VoiceOver, larger text sizes and dark mode</li>
+    </ul>
+
+    <h2>Support</h2>
+    <p>For help or feedback, email <a href="mailto:support@mooexpress.com">support@mooexpress.com</a>.</p>
+
+    <h2>Privacy</h2>
+    <p>Braille Go collects no data. Read the <a href="/braille-go/privacy/">privacy policy</a>.</p>
+
+    <footer>&copy; <span id="year"></span> mooexpress</footer>
+  </main>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
