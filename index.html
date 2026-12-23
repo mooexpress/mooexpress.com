@@ -3,149 +3,132 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>mooexpress — Apps &amp; Websites</title>
-  <meta name="description" content="Apps and websites built by mooexpress.">
-  <style>
-    :root {
-      --bg: #fafafa;
-      --fg: #1a1a1a;
-      --muted: #666;
-      --card: #fff;
-      --border: #e5e5e5;
-      --accent: #2563eb;
+  <title>Moo Express LLC: apps and web software</title>
+  <meta name="description" content="Moo Express LLC is a software company in Encino, California. We make apps and websites for chemistry, running, gifting, language and accessibility.">
+  <link rel="canonical" href="https://mooexpress.com/">
+  <meta property="og:title" content="Moo Express LLC: apps and web software">
+  <meta property="og:description" content="Moo Express LLC is a software company in Encino, California. We make apps and websites for chemistry, running, gifting, language and accessibility.">
+  <meta property="og:url" content="https://mooexpress.com/">
+  <meta property="og:site_name" content="Moo Express LLC">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Moo Express LLC",
+    "legalName": "Moo Express LLC",
+    "url": "https://mooexpress.com/",
+    "email": "support@mooexpress.com",
+    "founder": { "@type": "Person", "name": "Sunhwan Jo" },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "18034 Ventura Blvd, Unit #659",
+      "addressLocality": "Encino",
+      "addressRegion": "CA",
+      "postalCode": "91316",
+      "addressCountry": "US"
     }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #111;
-        --fg: #eee;
-        --muted: #999;
-        --card: #1a1a1a;
-        --border: #2a2a2a;
-        --accent: #60a5fa;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--fg);
-      line-height: 1.5;
-    }
-    main {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 4rem 1.5rem;
-    }
-    header h1 { margin: 0 0 0.25rem; font-size: 2rem; }
-    header p { margin: 0 0 3rem; color: var(--muted); }
-    h2 {
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      margin: 0 0 1rem;
-    }
-    ul { list-style: none; padding: 0; margin: 0 0 3rem; display: grid; gap: 1rem; }
-    li a {
-      display: block;
-      padding: 1.25rem 1.5rem;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      color: inherit;
-      text-decoration: none;
-      transition: border-color 0.15s, transform 0.15s;
-    }
-    li a:hover { border-color: var(--accent); transform: translateY(-2px); }
-    .name { font-weight: 600; font-size: 1.1rem; }
-    .url { color: var(--accent); font-size: 0.9rem; }
-    .desc { margin: 0.4rem 0 0; color: var(--muted); }
-    header a { color: var(--accent); }
-    footer { color: var(--muted); font-size: 0.85rem; }
-  </style>
+  }
+  </script>
 </head>
 <body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/favicon.svg" width="30" height="30" alt="">Moo Express</a>
+      <nav aria-label="Main">
+        <a href="/#products">Products</a>
+        <a href="/about/">About</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+    </div>
+  </header>
+
   <main>
-    <header>
-      <h1>mooexpress</h1>
-      <p>Apps and websites I've built. Read my blog at <a href="https://sunhwanj.com" target="_blank" rel="noopener">sunhwanj.com</a>.</p>
-    </header>
+    <div class="wrap hero">
+      <h1>Useful software for specific jobs</h1>
+      <p>Moo Express LLC is an independent software company in Encino, California. We design, build and run mobile apps and web tools, from chemistry software to a braille reader.</p>
+      <a class="button" href="#products">See our products</a>
+      <a href="/contact/">Contact us</a>
+    </div>
 
-    <section>
-      <h2>Chemistry Tools</h2>
-      <ul>
+    <section class="wrap" id="products">
+      <h2>Products</h2>
+      <ul class="products">
         <li>
-          <a href="https://reactable.net" target="_blank" rel="noopener">
-            <div class="name">Reactable</div>
-            <div class="url">reactable.net</div>
-            <p class="desc">A website for chemical data visualization and analysis.</p>
-          </a>
+          <a class="shot" href="https://reactable.net" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/reactable.webp" width="1280" height="800" alt="" loading="lazy"></a>
+          <h3>Reactable</h3>
+          <p>Explore chemical datasets in the browser. Load a CSV or SDF file, view structures, then search, cluster and filter compounds.</p>
+          <a href="https://reactable.net" target="_blank" rel="noopener">Open reactable.net</a>
         </li>
         <li>
-          <a href="https://sketchable.net" target="_blank" rel="noopener">
-            <div class="name">Sketchable</div>
-            <div class="url">sketchable.net</div>
-            <p class="desc">Draw chemical structures in the browser and export them as SVG, CDXML, or MOL files.</p>
-          </a>
+          <a class="shot" href="https://sketchable.net" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/sketchable.webp" width="1280" height="800" alt="" loading="lazy"></a>
+          <h3>Sketchable</h3>
+          <p>Draw chemical structures in the browser and export them as SVG, CDXML or MOL files.</p>
+          <a href="https://sketchable.net" target="_blank" rel="noopener">Open sketchable.net</a>
         </li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Running</h2>
-      <ul>
         <li>
-          <a href="https://runmajor.net" target="_blank" rel="noopener">
-            <div class="name">Run Major</div>
-            <div class="url">runmajor.net</div>
-            <p class="desc">Track the Abbott World Marathon Majors and get email alerts when race entry windows open.</p>
-          </a>
+          <a class="shot" href="https://runmajor.net" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/runmajor.webp" width="1280" height="800" alt="" loading="lazy"></a>
+          <h3>Run Major</h3>
+          <p>Track entry windows, drawing dates and race days for the Abbott World Marathon Majors, with email alerts when entry opens.</p>
+          <a href="https://runmajor.net" target="_blank" rel="noopener">Open runmajor.net</a>
         </li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Gifting</h2>
-      <ul>
         <li>
-          <a href="https://justawish.net" target="_blank" rel="noopener">
-            <div class="name">Just a Wish</div>
-            <div class="url">justawish.net</div>
-            <p class="desc">Create ad-free wishlists and run Secret Santa gift exchanges with friends and family.</p>
-          </a>
+          <a class="shot" href="https://justawish.net" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/justawish.webp" width="1280" height="800" alt="" loading="lazy"></a>
+          <h3>Just a Wish</h3>
+          <p>Create ad-free wishlists from any store and run Secret Santa gift exchanges with friends and family.</p>
+          <a href="https://justawish.net" target="_blank" rel="noopener">Open justawish.net</a>
+        </li>
+        <li>
+          <a class="shot phones" href="/braille-go/" tabindex="-1" aria-hidden="true"><img src="/assets/braille-go-editor.webp" width="540" height="1173" alt="" loading="lazy"><img src="/assets/braille-go-list.webp" width="540" height="1173" alt="" loading="lazy"></a>
+          <h3>Braille Go</h3>
+          <p>An app for iPhone and iPad, coming to the App Store. Enter braille dot by dot, read the English translation, and save entries with a photo.</p>
+          <a href="/braille-go/">About Braille Go</a>
+        </li>
+        <li>
+          <a class="shot glyph" href="https://play.google.com/store/apps/details?id=com.busu.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span lang="ko">部首</span></a>
+          <h3><span lang="ko">부수</span> (BUSU)</h3>
+          <p>An offline Hanja dictionary for Android with 77,000 characters, searchable by radical, stroke count, pronunciation or handwriting.</p>
+          <a href="https://play.google.com/store/apps/details?id=com.busu.app" target="_blank" rel="noopener">Get BUSU on Google Play</a>
         </li>
       </ul>
     </section>
 
-    <section>
-      <h2>Language</h2>
-      <ul>
-        <li>
-          <a href="https://play.google.com/store/apps/details?id=com.busu.app" target="_blank" rel="noopener">
-            <div class="name">부수 (BUSU)</div>
-            <div class="url">Google Play</div>
-            <p class="desc">An offline Hanja dictionary for Android with 77,000 characters, searchable by radical, stroke count, pronunciation, or handwriting.</p>
-          </a>
-        </li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Accessibility</h2>
-      <ul>
-        <li>
-          <a href="/braille-go/">
-            <div class="name">Braille Go</div>
-            <div class="url">iPhone &amp; iPad</div>
-            <p class="desc">Enter braille dot by dot and read the English translation, then save entries with a photo.</p>
-          </a>
-        </li>
-      </ul>
-    </section>
-
-    <footer>&copy; <span id="year"></span> mooexpress</footer>
+    <div class="band">
+      <div class="wrap">
+        <section>
+          <h2>About the company</h2>
+          <p>Moo Express was founded by Sunhwan Jo. The company develops, publishes and supports every product on this page.</p>
+          <a href="/about/">More about Moo Express</a>
+        </section>
+        <section>
+          <h2>Support</h2>
+          <p>For help with a product, a bug report or a business question, email <a href="mailto:support@mooexpress.com">support@mooexpress.com</a>.</p>
+          <a href="/contact/">Contact details</a>
+        </section>
+      </div>
+    </div>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <address>
+        <strong>Moo Express LLC</strong><br>
+        18034 Ventura Blvd, Unit #659<br>
+        Encino, CA 91316<br>
+        United States<br>
+        <a href="mailto:support@mooexpress.com">support@mooexpress.com</a>
+      </address>
+      <div>
+        <nav aria-label="Footer">
+          <a href="/about/">About</a>
+          <a href="/contact/">Contact</a>
+          <a href="/privacy/">Privacy</a>
+        </nav>
+        <p>&copy; <span id="year">2026</span> Moo Express LLC</p>
+      </div>
+    </div>
+  </footer>
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
